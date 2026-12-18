@@ -135,7 +135,9 @@ Each employee record contains:
 ## API Testing
 
 All API endpoints can be tested using **Postman**. Send the required request body and use the authentication cookie for protected routes.
+##
+Developed as a backend development project to practice Node.js, Express.js, MongoDB, authentication, and CRUD operations.
 
 ## Author
 
-Developed as a backend development project to practice Node.js, Express.js, MongoDB, authentication, and CRUD operations.
+Aryanandana
